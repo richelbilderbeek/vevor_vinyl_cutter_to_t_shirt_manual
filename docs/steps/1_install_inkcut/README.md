@@ -32,14 +32,14 @@ On a Linux computer, start a terminal:
 
 ???- question "How does this look like?"
 
-    ![An Ubuntu dekstop with Firefox](ubuntu_desktop_with_firefox.png)
+    ![An Ubuntu desktop with Firefox](ubuntu_desktop_with_firefox.png)
 
 - Press the Meta/Windows key (between Ctrl and Alt at the bottom
   left of the keyboard)
 
 ???- question "How does this look like?"
 
-    ![An Ubuntu dekstop when the meta key is pressed](press_meta_key.png)
+    ![An Ubuntu desktop when the meta key is pressed](press_meta_key.png)
 
 - Type `terminal`
 

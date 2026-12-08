@@ -3,7 +3,7 @@
 
 In this page of
 [the vinyl cutter to T-shirt manual](https://richelbilderbeek.github.io/vevor_vinyl_cutter_to_t_shirt_manual/),
-we give an overvire of all machines needed, as well as the procedure.
+we give an overview of all machines needed, as well as the procedure.
 
 For this procedure, these are the machines and materials needed:
 
@@ -24,7 +24,7 @@ Step|Description
 2   |[Setup Inkcut](2_setup_inkcut.md)
 3   |[Get T-shirts](3_get_t_shirts.md)
 4   |[Get vinyl](4_get_vinyl.md)
-5   |[Connect vinyl cuter](5_connect_vinyl_cutter.md)
+5   |[Connect vinyl cutter](5_connect_vinyl_cutter.md)
 6   |[Setup vinyl cutter](6_setup_vinyl_cutter.md)
 7   |[Place foil](7_place_foil.md)
 8   |[Setup Inkcut connection](8_setup_inkcut_connection.md)

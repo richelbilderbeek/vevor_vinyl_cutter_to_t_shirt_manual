@@ -30,7 +30,7 @@ should match the desired temperature.
 
     > Press not yet ready. It should say `T=160/160C`.
     > A temperature from
-    > 155 to 165 degrees Celcius would also be fine.
+    > 155 to 165 degrees Celsius would also be fine.
 
 Place the T-shirt under the press,
 with the foil still at the desired location on the t-shirt.

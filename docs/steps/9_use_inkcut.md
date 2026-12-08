@@ -51,11 +51,11 @@ Click on 'Device | Send to device' to start the vinyl cutter.
 
 ## 9.5. Common errors
 
-### 9.5.1. `Permssion denied: `/dev/usb/lp0`
+### 9.5.1. `Permission denied: `/dev/usb/lp0`
 
 ???- question "How does the full error look like?"
 
-    ![`Permssion denied: `/dev/usb/lp0`](permission_denied_lp0.png)
+    ![`Permission denied: `/dev/usb/lp0`](permission_denied_lp0.png)
 
 In a terminal, type the line below and print again.
 

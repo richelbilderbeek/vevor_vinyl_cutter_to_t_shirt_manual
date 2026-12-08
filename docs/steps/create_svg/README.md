@@ -12,7 +12,7 @@ Inkcut can only load SVGs.
     A type of image that consists out of lines,
     e.g. 'A line from (0,0) to (10,20)',
     instead out of pixels.
-    Due to this, you can zoom in indefinitly
+    Due to this, you can zoom in indefinitely
     on such an image and the lines will always be sharp.
 
     SVG is an abbreviation of 'Scalable Vector Graphics':
