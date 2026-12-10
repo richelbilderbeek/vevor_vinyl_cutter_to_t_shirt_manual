@@ -56,7 +56,7 @@ Lines  |![Correct lines](correct_lines.png)  |![Incorrect lines](incorrect_lines
 This happens when you have three roller wheels connected to the vinyl,
 instead of just two.
 
-Disconnect the middle weel from the vinyl.
+Disconnect the middle wheel from the vinyl.
 
 ## The cut does not cut
 
