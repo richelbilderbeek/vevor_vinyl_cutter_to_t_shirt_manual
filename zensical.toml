@@ -7,6 +7,11 @@ repo_url = "https://github.com/richelbilderbeek/vevor_vinyl_cutter_to_t_shirt_ma
 repo_name = "richelbilderbeek/vevor_vinyl_cutter_to_t_shirt_manual"
 edit_uri = "blob/main/docs/"
 
+# Count visitors per page with GoatCounter, see docs/javascripts/goatcounter.js
+extra_javascript = [
+  "javascripts/goatcounter.js",
+]
+
 nav = [
   { "Home" = "index.md" },
   { "Steps" = [
