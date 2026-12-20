@@ -1,0 +1,193 @@
+/*
+ * Vinyl cutter to T-shirt theme for the Vinyl cutter to T-shirt manual website.
+ *
+ * Ideas used:
+ *  - Header: a green self-healing cutting mat with a grid,
+ *    and a blade that cuts a dashed line along the bottom
+ *  - Tabs: the fabric of a heather grey T-shirt
+ *  - Content background: the faint grid of the cutting mat
+ *  - Headings: a strip of glossy vinyl with its backing peeled off,
+ *    and a T-shirt in front
+ *  - Images: with a dashed cut line around them
+ */
+
+:root {
+  --cutting-mat-green: #2f7d5b;
+  --cutting-mat-green-dark: #22603f;
+  --cutting-mat-line: rgba(255, 255, 255, 0.16);
+  --cutting-mat-line-major: rgba(255, 255, 255, 0.3);
+  --vinyl-pink: #e6378a;
+  --vinyl-pink-dark: #b8226a;
+  --vinyl-backing: #f3ecd9;
+  --tshirt-grey: #8c9196;
+  --mat-grid: rgba(47, 125, 91, 0.07);
+}
+
+[data-md-color-scheme="slate"] {
+  --mat-grid: rgba(120, 200, 160, 0.06);
+}
+
+/* Colours used by the theme itself */
+[data-md-color-scheme="default"],
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: var(--cutting-mat-green);
+  --md-primary-fg-color--light: #3f9670;
+  --md-primary-fg-color--dark: var(--cutting-mat-green-dark);
+  --md-accent-fg-color: var(--vinyl-pink);
+  --md-typeset-a-color: var(--vinyl-pink-dark);
+}
+
+[data-md-color-scheme="slate"] {
+  --md-typeset-a-color: #ff6fb0;
+}
+
+/* Header: a cutting mat, with a grid of 1 cm and 5 cm lines */
+.md-header {
+  position: relative;
+  background-color: var(--cutting-mat-green);
+  background-image:
+    linear-gradient(var(--cutting-mat-line-major) 1px, transparent 1px),
+    linear-gradient(90deg, var(--cutting-mat-line-major) 1px, transparent 1px),
+    linear-gradient(var(--cutting-mat-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--cutting-mat-line) 1px, transparent 1px);
+  background-size: 60px 60px, 60px 60px, 12px 12px, 12px 12px;
+  overflow: hidden;
+}
+
+/* The logo on a piece of white vinyl */
+.md-header__button.md-logo img {
+  background: #fff;
+  border-radius: 4px;
+  padding: 2px;
+}
+
+/* The line that the blade has cut */
+.md-header::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 2px;
+  height: 2px;
+  width: 100%;
+  background: repeating-linear-gradient(90deg, #fff 0 8px, transparent 8px 13px);
+  transform-origin: left;
+  animation: cut-line 10s linear infinite;
+  pointer-events: none;
+}
+
+/* The blade holder that cuts the line */
+.md-header::after {
+  content: "";
+  position: absolute;
+  bottom: 2px;
+  left: 0;
+  width: 10px;
+  height: 16px;
+  background: linear-gradient(to bottom, #333 0 70%, #ccc 70% 100%);
+  clip-path: polygon(0 0, 100% 0, 100% 70%, 60% 100%, 40% 100%, 0 70%);
+  animation: move-blade 10s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes cut-line {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@keyframes move-blade {
+  from { left: -5px; }
+  to { left: calc(100% - 5px); }
+}
+
+/* Tabs: the fabric of a heather grey T-shirt */
+.md-tabs {
+  background-color: var(--tshirt-grey);
+  background-image:
+    repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.07) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(-45deg, rgba(0, 0, 0, 0.06) 0 1px, transparent 1px 3px);
+}
+
+/* Content background: the faint grid of the cutting mat */
+.md-main {
+  background-image:
+    linear-gradient(var(--mat-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--mat-grid) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* h1: a strip of glossy vinyl, with the backing paper peeled off at the end */
+.md-typeset h1 {
+  font-weight: 700;
+  padding-bottom: 0.5em;
+  background-image:
+    linear-gradient(
+      90deg,
+      var(--vinyl-pink) 0 85%,
+      var(--vinyl-backing) 85% 100%
+    ),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.5) 0 2px, transparent 2px);
+  background-size: 100% 6px, 85% 6px;
+  background-position: left bottom, left bottom;
+  background-repeat: no-repeat;
+}
+
+/* h2: a T-shirt in front */
+.md-typeset h2::before {
+  content: "👕 ";
+}
+
+/* h3: a pink strip of vinyl */
+.md-typeset h3 {
+  border-left: 0.25em solid var(--vinyl-pink);
+  padding-left: 0.5em;
+}
+
+/* Code blocks */
+.md-typeset pre > code {
+  border-left: 4px solid var(--vinyl-pink);
+}
+
+/* Images: with a dashed cut line around them */
+.md-typeset img:not(.twemoji):not([src*="logo"]):not(a img) {
+  border-radius: 4px;
+  outline: 2px dashed var(--cutting-mat-green);
+  outline-offset: 4px;
+}
+
+/* Footer: the cutting mat again */
+.md-footer {
+  background-color: var(--cutting-mat-green-dark);
+  border-top: 3px solid var(--vinyl-pink);
+}
+
+/* White letters on the dark header, tabs and footer */
+.md-header,
+.md-header .md-header__title,
+.md-header .md-header__button,
+.md-header .md-source,
+.md-tabs,
+.md-tabs__link,
+.md-footer,
+.md-footer__link,
+.md-footer__title,
+.md-footer__direction,
+.md-footer-meta,
+.md-footer-meta a,
+.md-copyright,
+.md-copyright a,
+html .md-footer-meta.md-typeset a:not(:focus, :hover),
+html .md-footer-meta.md-typeset a {
+  color: #fff;
+}
+
+.md-tabs__link--active,
+.md-tabs__link:hover {
+  opacity: 1;
+  font-weight: 700;
+}
+
+/* Respect users that do not want moving things */
+@media (prefers-reduced-motion: reduce) {
+  .md-header::before { animation: none; transform: scaleX(1); }
+  .md-header::after { animation: none; left: calc(100% - 5px); }
+}

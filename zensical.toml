@@ -12,6 +12,11 @@ extra_javascript = [
   "javascripts/goatcounter.js",
 ]
 
+# Vinyl cutter to T-shirt theme, see docs/stylesheets/vinyl_cutter.css
+extra_css = [
+  "stylesheets/vinyl_cutter.css",
+]
+
 nav = [
   { "Home" = "index.md" },
   { "Steps" = [
