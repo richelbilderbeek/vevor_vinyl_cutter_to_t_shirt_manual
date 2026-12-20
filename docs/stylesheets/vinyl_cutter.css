@@ -191,3 +191,19 @@ html .md-footer-meta.md-typeset a {
   .md-header::before { animation: none; transform: scaleX(1); }
   .md-header::after { animation: none; left: calc(100% - 5px); }
 }
+
+/* Search box in the header: white magnifying glass and text */
+.md-header .md-search__button {
+  color: #fff;
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.md-header .md-search__button:focus,
+.md-header .md-search__button:hover {
+  color: #fff;
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+.md-header .md-search__button::before {
+  background-color: #fff;
+}
