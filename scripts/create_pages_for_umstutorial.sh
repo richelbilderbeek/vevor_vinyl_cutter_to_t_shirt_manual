@@ -23,7 +23,7 @@ wget -N --no-if-modified-since https://raw.githubusercontent.com/uppsala-makersp
 
 
 # This will be the same for all generated pages
-mkdocs_home_url="https://uppsala-makerspace.github.io/vevor_vinyl_cutter_to_t_shirt_manual"
+mkdocs_home_url="https://richelbilderbeek.github.io/vevor_vinyl_cutter_to_t_shirt_manual"
 
 # if [[ "this" == "nonsense" ]]; then # My favorite debug statement :-)
 
